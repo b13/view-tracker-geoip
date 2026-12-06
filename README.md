@@ -91,7 +91,7 @@ View Tracker GeoIP was created by David Steeb and is maintained by
 This product includes GeoLite2 data created by MaxMind, available from
 [maxmind.com](https://www.maxmind.com).
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=view_tracker_geoip&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=view_tracker_geoip&utm_medium=readme)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
