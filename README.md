@@ -83,15 +83,23 @@ first; if your CDN sent a country header, this extension skips its lookup.
 That way the CDN header is used where it exists, and the local database is
 the fallback, for example on a staging system without a CDN.
 
+## Where the Countries Show Up
+
+View Tracker stores the country with each view. [View Tracker Pro](https://b13.com/products/view-tracker-pro-for-typo3?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-geoip)
+shows it in the country widget, the analysis in the backend module, the
+exports, and the mail reports.
+[AI Bot Tracker](https://b13.com/typo3-extensions/ai-bot-tracker?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-geoip)
+uses it for the countries of bot fetches.
+
 ## Credits
 
 View Tracker GeoIP was created by David Steeb and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=view_tracker_geoip&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-geoip), Stuttgart, Germany.
 
 This product includes GeoLite2 data created by MaxMind, available from
 [maxmind.com](https://www.maxmind.com).
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=view_tracker_geoip&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-geoip)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
