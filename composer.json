@@ -4,11 +4,11 @@
 	"description": "Country enrichment for b13/view-tracker via a local MaxMind GeoIP database (b13/magnets)",
 	"license": "GPL-2.0-or-later",
 	"keywords": ["TYPO3", "extension", "statistics", "geoip", "country"],
-	"homepage": "https://b13.com",
+	"homepage": "https://github.com/b13/view-tracker-geoip",
 	"authors": [
 		{
 			"name": "b13 GmbH",
-			"homepage": "https://b13.com"
+			"homepage": "https://b13.com/?utm_source=packagist&utm_medium=referral&utm_campaign=view-tracker-geoip"
 		}
 	],
 	"support": {
