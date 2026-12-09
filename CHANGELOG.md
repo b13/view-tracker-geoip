@@ -11,6 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **README links follow the b13.com scheme** and say where the country
   shows up: in View Tracker Pro and AI Bot Tracker.
+- **Set documentation, repository and issue links in TER.** The publish
+  workflow updates them from `composer.json` after each release, and on
+  manual dispatch.
 
 ## [1.1.0] — 2026-11-25
 
