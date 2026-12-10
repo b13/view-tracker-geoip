@@ -12,6 +12,7 @@
 		}
 	],
 	"support": {
+		"docs": "https://b13.com/typo3-extensions/view-tracker/documentation/countries?utm_source=packagist&utm_medium=referral&utm_campaign=view-tracker-geoip",
 		"email": "typo3@b13.com",
 		"issues": "https://github.com/b13/view-tracker-geoip/issues",
 		"source": "https://github.com/b13/view-tracker-geoip"
