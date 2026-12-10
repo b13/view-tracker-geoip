@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Set documentation, repository and issue links in TER.** The publish
   workflow updates them from `composer.json` after each release, and on
   manual dispatch.
+- **Documentation link points to b13.com.** `support.docs` in
+  `composer.json` links the Countries chapter of the View Tracker
+  documentation, which covers this extension. Packagist and TER show it.
+- **Extension icon stored without embedded CSS.**
 
 ## [1.1.0] — 2026-11-25
 
