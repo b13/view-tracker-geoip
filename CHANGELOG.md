@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.2] — 2027-01-01
+
+### Changed
+
+- **Homepage link points to b13.com.** Packagist links the View Tracker
+  page instead of the GitHub repository. No functional changes.
+- **TER publishing workflow updated.**
+
 ## [1.1.1] — 2026-12-10
 
 ### Changed
